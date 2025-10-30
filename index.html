@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Mitigation Plan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    html, body { overflow: visible !important; margin:0; }
+    details { overflow: visible !important; }
+    body { font-family:'Open Sans',Segoe UI,Arial,sans-serif; font-size:14px; line-height:1.4; }
+
+    /* Frame + toolbar */
+    .frame { max-width:900px; margin:12px auto; border:1px solid #e5e7eb; border-radius:12px; box-shadow:0 2px 6px rgba(0,0,0,0.05); overflow:visible; }
+    .toolbar { display:flex; gap:8px; justify-content:space-between; align-items:center; padding:10px 14px; border-bottom:1px solid #eee; background:#fafafa; position:sticky; top:0; z-index:2; border-top-left-radius:12px; border-top-right-radius:12px; }
+    .status { font-size:12px; color:#5f6368; }
+    .btn { padding:6px 10px; border:1px solid #d0d0d0; background:#fff; border-radius:6px; cursor:pointer; font-weight:600; font-size:13px; }
+    .btn:hover { background:#f3f4f4; }
+
+    .tiers { padding:12px; }
+    .card { overflow:visible; border:1px solid #e5e7eb; border-radius:12px; box-shadow:0 2px 6px rgba(0,0,0,0.05); margin-bottom:12px; background:#fff; }
+    .summary { cursor:pointer; list-style:none; padding:10px 14px; display:flex; align-items:center; gap:10px; border-top-left-radius:12px; border-top-right-radius:12px; }
+    .dot { width:10px; height:10px; border-radius:999px; }
+    .pill { font-size:11px; border-radius:999px; padding:3px 8px; border:1px solid; }
+    .section { padding:12px 16px; }
+
+    input[type="text"], textarea {
+      border:1px solid #d1d5db; border-radius:5px; padding:5px 8px; font-family:inherit; font-size:14px;
+    }
+    input[type="text"]{ width:100%; margin-top:5px; }
+    .small-input{ width:140px; }
+    textarea{ width:100%; height:60px; resize:vertical; margin-top:5px; }
+    .row{ padding:8px 0; border-bottom:1px solid #e5e7eb; }
+    .row:last-child{ border-bottom:none; }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <div class="toolbar">
+      <div class="status" id="saveStatus">Loading…</div>
+      <div style="display:flex; gap:8px;">
+        <button class="btn" id="saveNowBtn">Save Now</button>
+        <button class="btn" id="reloadBtn">Reload</button>
+      </div>
+    </div>
+
+    <div class="tiers" id="tiersRoot">
+
+      <!-- TIER 1 -->
+      <details class="card tier-block">
+        <summary class="summary" style="background:#f0fdf4;">
+          <span class="dot" style="background:#16a34a;"></span>
+          <span style="font-weight:600; color:#166534; flex:1;">Readiness Tier 1 — Business as Usual</span>
+          <span class="pill" style="background:#dcfce7; border-color:#bbf7d0; color:#14532d;">LOW RISK</span>
+        </summary>
+        <div class="section">
+          <div class="row"><b>Situational Risk:</b><br>Business as Usual (1)</div>
+          <div class="row"><b>Business Intent:</b><br>We want employees to come to the office.</div>
+          <div class="row"><b>Triggers & Indicators:</b><br>Conflict contained to Gaza only; no rocket fire on Tel Aviv for more than a week.</div>
+          <div class="row"><b>Office MOO:</b><br>BAU – fully open.</div>
+          <div class="row"><b>HFC Guidelines:</b><br>No change.</div>
+          <div class="row"><b>GS Actions for Consideration:</b><br>Refresh contingency plans.<br>Monthly emergency preparedness audit (GSS TLV internal).</div>
+          <div class="row"><b>Facilities:</b><br>BAU – verifying saferoom readiness.</div>
+          <div class="row"><b>Culinary:</b><br>BAU – full service.</div>
+          <div class="row"><b>Employee Experience (EE):</b><br>BAU.</div>
+          <div class="row">
+            <b>Suggested Comms:</b><br>
+            <input type="text" placeholder="Enter comms plan…">
+          </div>
+          <div class="row">
+            <b>Total CW on Site:</b><br>
+            <input type="text" class="small-input" placeholder="Enter number…">
+          </div>
+          <div class="row">
+            <b>Comments:</b><br>
+            <textarea placeholder="Add notes or observations…"></textarea>
+          </div>
+        </div>
+      </details>
+
+      <!-- TIER 2 -->
+      <details class="card tier-block">
+        <summary class="summary" style="background:#fffbeb;">
+          <span class="dot" style="background:#f59e0b;"></span>
+          <span style="font-weight:600; color:#92400e; flex:1;">Readiness Tier 2 — Low</span>
+          <span class="pill" style="background:#fef3c7; border-color:#fde68a; color:#92400e;">LOW</span>
+        </summary>
+        <div class="section">
+          <div class="row"><b>Situational Risk:</b><br>Low (2)</div>
+          <div class="row"><b>Business Intent:</b><br>Employees are encouraged to come to the office; attendance is optional.</div>
+          <div class="row"><b>Triggers & Indicators:</b><br>The conflict is limited to military exchanges between Gaza-based groups and Israel. No significant northern activity. Sporadic daily rockets toward TLV; no additional terror attacks in Israel.</div>
+          <div class="row"><b>Office MOO:</b><br>BAU – fully open. Limited events and social activities based on daily risk assessment.</div>
+          <div class="row"><b>HFC Guidelines (expected):</b><br>• Educational: no restrictions.<br>• Workplaces: operating without restrictions.<br>• Gatherings: up to 30 outdoors; up to 300 indoors.<br>• Beaches: closed to the public.</div>
+          <div class="row"><b>GS Actions for Consideration:</b><br>• Refresher brief on evacuation protocols.<br>• Office awareness posts.<br>• Schedule trigger-monitoring meetings with GSPSO, GSOC & GSII.<br>• Flag Low risk to TLV leadership.<br>• Convene CAT calls & set cadence.</div>
+          <div class="row"><b>Facilities:</b><br>BAU – verifying saferoom readiness.</div>
+          <div class="row"><b>Culinary:</b><br><u>Sarona:</u> MK service on open floors. Café 37 open for breakfast & lunch (reduced offering in Negev). HC ~20–25 CW.<br><u>Rothschild:</u> MK service on open floors. Recharge Café open for breakfast & lunch (reduced offering). HC ~5–6 CW.</div>
+          <div class="row"><b>Employee Experience (EE):</b><br>BAU.</div>
+          <div class="row">
+            <b>Suggested Comms:</b><br>
+            <input type="text" placeholder="Enter comms plan…">
+          </div>
+          <div class="row">
+            <b>Total CW on Site:</b><br>
+            <input type="text" class="small-input" placeholder="Enter number…">
+          </div>
+          <div class="row">
+            <b>Comments:</b><br>
+            <textarea placeholder="Add notes or observations…"></textarea>
+          </div>
+        </div>
+      </details>
+
+      <!-- TIER 3 -->
+      <details class="card tier-block">
+        <summary class="summary" style="background:#fff7ed;">
+          <span class="dot" style="background:#ea580c;"></span>
+          <span style="font-weight:600; color:#9a3412; flex:1;">Readiness Tier 3 — Medium</span>
+          <span class="pill" style="background:#ffedd5; border-color:#fed7aa; color:#9a3412;">MEDIUM</span>
+        </summary>
+        <div class="section">
+          <div class="row"><b>Situational Risk:</b><br>Medium (3)</div>
+          <div class="row"><b>Business Intent:</b><br>You can come to the office; expect limited services.</div>
+          <div class="row"><b>Triggers & Indicators:</b><br>Full IDF operation in Gaza; sporadic rocket attacks on Israel’s central district from Gaza.<br>The conflict continues for a sustained period.<br>Rogue groups join fighting on the northern border with Lebanon.</div>
+          <div class="row"><b>Office MOO:</b><br><u>Sarona:</u> 1 entry/exit. Floors 31–36 operational; Café on L37 (limited; ground floor closed due to risk). Floors 46–50 closed. Labs by director approval with 48h coordination. Working days 08:00–18:00.<br><br><u>Rothschild:</u> 1 entry/exit (L22). Floors 21–24 operational. Floors 13 & 26–27 only for specific tasks with director approval and 48h coordination. Working days 08:00–18:00. No events/visitors.</div>
+          <div class="row"><b>HFC Guidelines (expected):</b><br>• Educational: only inside a standard protected space.<br>• Workplaces: operate indoors or within reach of a protected area.<br>• Gatherings: up to 30 outdoors; up to 300 indoors.<br>• Beaches: closed to the public.</div>
+          <div class="row"><b>GS Actions for Consideration:</b><br>• Test PA system and missile alarm buttons across all sites.<br>• GSII & FusionOps increase threat monitoring per HFC guidelines.<br>• Clear shelter routes; check safe rooms and emergency bags.<br>• Monitor local TV; escalate incidents to GSOC.<br>• Notify TLV leadership of Medium risk; increase CAT/CMT cadence.<br>• Issue travel advisories; reconsider non-essential travel.<br>HC (Security + SCR + Evac): ~30.</div>
+          <div class="row"><b>Facilities:</b><br>Limited services; cleaning on operating floors only. HC ~8 CW (combined).</div>
+          <div class="row"><b>Culinary:</b><br><u>Sarona:</u> MK on L34 & L35. Wolt active; Security assists to L37 Negev Restaurant.<br><u>Rothschild:</u> MK on L23 & L24. Wolt active; Security assists to Recharge Café.</div>
+          <div class="row"><b>EE (Employee Experience):</b><br>Time-limited in-person support. Supply chain BAU. Partial service availability due to limited IT on-site access.</div>
+          <div class="row">
+            <b>Suggested Comms:</b><br>
+            <input type="text" placeholder="Enter comms plan…">
+          </div>
+          <div class="row">
+            <b>Total CW on Site:</b><br>
+            <input type="text" class="small-input" placeholder="Enter number…">
+          </div>
+          <div class="row">
+            <b>Comments:</b><br>
+            <textarea placeholder="Add notes…"></textarea>
+          </div>
+        </div>
+      </details>
+
+      <!-- TIER 4 -->
+      <details class="card tier-block">
+        <summary class="summary" style="background:#fef2f2;">
+          <span class="dot" style="background:#ef4444;"></span>
+          <span style="font-weight:600; color:#991b1b; flex:1;">Readiness Tier 4 — High</span>
+          <span class="pill" style="background:#fee2e2; border-color:#fecaca; color:#991b1b;">HIGH</span>
+        </summary>
+        <div class="section">
+          <div class="row"><b>Situational Risk:</b><br>High (4)</div>
+          <div class="row"><b>Business Intent:</b><br>Come to the office only if you feel unsafe at home.</div>
+          <div class="row"><b>Triggers & Indicators:</b><br>Continuous rocket attacks on the Tel Aviv area.<br>Conflict expands; full ground invasion into Gaza.<br>Violence in mixed cities; confrontations in the West Bank & Jerusalem.<br>Organized terror attacks and security incidents inside Israel.</div>
+          <div class="row"><b>Office MOO:</b><br>Offices limited; restricted capacity for employees who must attend (low HC due to IDF reserve recruitment and travel risk).<br><br><u>Sarona:</u> 1 entry/exit. L34–L35 operational (≤100 total). L33 optional (≤50 per floor due to evac). Café on L37 for light meals only (ground floor closed). L31–L32, L46–L50 closed. RL (Labs only) by director approval with 48h coordination.<br><br><u>Rothschild:</u> 1 entry/exit (L22). L23–L24 operational. L13, L21–L22 closed. L26–L27 only for specific tasks with VP approval and 48h coordination.<br><br>Working days only (08:00–18:00). No events.</div>
+          <div class="row"><b>HFC Guidelines (expected):</b><br>• Educational: prohibited.<br>• Workplaces: only where a standard protected space is reachable within shelter time.<br>• Gatherings: up to 10 outdoors; up to 50 indoors.</div>
+          <div class="row"><b>GS Actions for Consideration:</b><br>• Recommend WFH.<br>• Add security posts to cover all operating floors; support full evacuation.<br>• Open storages for 24/7 access (ongoing situation).<br>• Flag High risk to TLV & GS leadership.<br>• Consider activating CMT with regional leaders, HR & Legal.<br>• Provide guidance/support to employees in mixed cities.<br>• No travel allowed into Israel.<br>HC (Security + SCR + Evac): ~18.</div>
+          <div class="row"><b>Facilities:</b><br>Urgent services only; cleaning on opened floors. HC ~5 CW (both sites).</div>
+          <div class="row"><b>Culinary:</b><br><u>Sarona:</u> MK on L34 & L35. Wolt active; Security assists to L37 Galil Restaurant.<br><u>Rothschild:</u> MK on L23 & L24. Wolt active; Security assists to Recharge Café.</div>
+          <div class="row"><b>EE (Employee Experience):</b><br>Remote support; accessories via VM on open floors; hardware by business priorities; NH: BAU.</div>
+          <div class="row">
+            <b>Suggested Comms:</b><br>
+            <input type="text" placeholder="Enter comms plan…">
+          </div>
+          <div class="row">
+            <b>Total CW on Site:</b><br>
+            <input type="text" class="small-input" placeholder="Enter number…">
+          </div>
+          <div class="row">
+            <b>Comments:</b><br>
+            <textarea placeholder="Add notes…"></textarea>
+          </div>
+        </div>
+      </details>
+
+      <!-- TIER 5 -->
+      <details class="card tier-block">
+        <summary class="summary" style="background:#fdf2f8;">
+          <span class="dot" style="background:#be185d;"></span>
+          <span style="font-weight:600; color:#9d174d; flex:1;">Readiness Tier 5 — Extreme</span>
+          <span class="pill" style="background:#fce7f3; border-color:#fbcfe8; color:#9d174d;">EXTREME</span>
+        </summary>
+        <div class="section">
+          <div class="row"><b>Situational Risk:</b><br>Extreme (5)</div>
+          <div class="row"><b>Business Intent:</b><br>Office closure — mandatory work from home.</div>
+          <div class="row"><b>Triggers & Indicators:</b><br>Direct hits impacting day-to-day civilian life.<br>Full-scale war between Israel and Gaza or other regional entities.<br>Sustained civil chaos in mixed cities with mounting fatalities and mass displacement.<br>Expanded violence in the West Bank and Jerusalem with mounting fatalities.<br>Regular terror attacks inside Israel, including suicide operations, with mounting fatalities.<br>Foreign-backed operations targeting Israel/Israeli assets from groups in Lebanon, Syria, Egypt, and Jordan.</div>
+          <div class="row"><b>Office MOO:</b><br>Office closure — mandatory WFH (GS only).</div>
+          <div class="row"><b>HFC Guidelines (expected):</b><br>–</div>
+          <div class="row"><b>GS Actions for Consideration:</b><br>• Office closure; mandatory WFH.<br>• Confirm number of employees & CWs on the ground.<br>• Guidance for on-PTO employees remaining in country (grab-bag, residential security).<br>• Consider relocating newly joined employees without an office to another office/country.<br>• Daily safety checks and check-ins with in-country employees.<br>• No travel.<br>HC (Security): ~6.</div>
+          <div class="row"><b>Facilities:</b><br>No services (reactive urgent calls only). Basic cleaning on demand (mainly toilets). HC ~1 CW on demand.</div>
+          <div class="row"><b>Culinary:</b><br>No service. GS team self-served.</div>
+          <div class="row"><b>EE (Employee Experience):</b><br>Remote support. Limited loaner replacement where possible (director approval).</div>
+          <div class="row">
+            <b>Suggested Comms:</b><br>
+            <input type="text" placeholder="Enter comms plan…">
+          </div>
+          <div class="row">
+            <b>Total CW on Site:</b><br>
+            <input type="text" class="small-input" placeholder="Enter number…">
+          </div>
+          <div class="row">
+            <b>Comments:</b><br>
+            <textarea placeholder="Add notes…"></textarea>
+          </div>
+        </div>
+      </details>
+
+    </div>
+  </div>
+
+  <script>
+    (function(){
+      // === Your backend constants ===
+      const API = {
+        url: 'https://script.google.com/macros/s/AKfycbwh_gRGkqcUPP0f7oMLfOcsvkfdmXWjQIKW_qFW_rFS7iZwYnb4GQbTe8eyYEtsTN73gg/exec',
+        token: 'Quack',
+        ns: 'mitigation'  // <-- unique namespace for this page
+      };
+
+      const root     = document.getElementById('tiersRoot');
+      const statusEl = document.getElementById('saveStatus');
+
+      function setStatus(msg){ statusEl.textContent = msg; }
+
+      // Collect all inputs & textareas within each tier, in DOM order
+      function serializeTier(detailsEl){
+        const fields = detailsEl.querySelectorAll('input[type="text"], textarea');
+        const values = Array.from(fields).map(el => el.value || '');
+        return { values };
+      }
+      function applyTier(detailsEl, data){
+        if(!data) return;
+        const fields = detailsEl.querySelectorAll('input[type="text"], textarea');
+        (data.values || []).forEach((v, i) => { if(fields[i]) fields[i].value = v; });
+      }
+      function serializeAll(){
+        const tiers = Array.from(root.querySelectorAll('.tier-block')).map(serializeTier);
+        return { tiers };
+      }
+
+      // Save with debounce
+      let timer = null;
+      function scheduleSave(){ if(timer) clearTimeout(timer); timer = setTimeout(saveNow, 600); }
+
+      async function saveNow(){
+        try{
+          setStatus('Saving…');
+          const url = `${API.url}?token=${encodeURIComponent(API.token)}&ns=${encodeURIComponent(API.ns)}`;
+          const res = await fetch(url, {
+            method: 'POST',
+            // IMPORTANT: no Content-Type header -> avoids CORS preflight
+            body: JSON.stringify(serializeAll())
+          });
+          const text = await res.text();
+          if(!res.ok || text !== 'OK') throw new Error('HTTP '+res.status+' '+text);
+          setStatus('Saved.');
+        }catch(err){
+          console.error(err);
+          setStatus('Save failed.');
+          alert('Server said:\n' + err.message);
+        }
+      }
+
+      async function loadData(){
+        try{
+          setStatus('Loading…');
+          const url = `${API.url}?token=${encodeURIComponent(API.token)}&ns=${encodeURIComponent(API.ns)}`;
+          const res = await fetch(url);
+          const text = await res.text();
+          if(!res.ok) throw new Error('HTTP '+res.status+' '+text);
+          const data = JSON.parse(text);
+
+          const blocks = root.querySelectorAll('.tier-block');
+          const tiers  = (data && Array.isArray(data.tiers)) ? data.tiers : [];
+          blocks.forEach((el, idx) => applyTier(el, tiers[idx]));
+
+          setStatus('Loaded.');
+        }catch(err){
+          console.error(err);
+          setStatus('Failed to load.');
+          alert('Server said:\n' + err.message);
+        }
+      }
+
+      // Autosave on any input/textarea change
+      root.addEventListener('input', function(e){
+        if(e.target.matches('input[type="text"], textarea')) scheduleSave();
+      });
+      document.getElementById('saveNowBtn').addEventListener('click', saveNow);
+      document.getElementById('reloadBtn').addEventListener('click', loadData);
+
+      // Initial load
+      loadData();
+    })();
+  </script>
+</body>
+</html>
